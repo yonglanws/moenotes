@@ -46,7 +46,9 @@ child-process limit) in the top-right corner and follow the built-in guide.
 
 1. Return to the AndVM home screen and tap **+** in the bottom-right corner → **ROM 市场** (ROM market).
    ![Choose a ROM](../../public/guide/starmoe-box/addrom.jpeg)
-2. **AndVM Lite Android 17** (643 MB) or **AndVM Lite Android 12** (454 MB) is recommended.
+2. Global server: **AndVM Lite Android 17** (643 MB) or **AndVM Lite Android 12** (454 MB) is recommended.
+   Japanese server: it signs in through Google Play, so choose a ROM that includes GMS — for example PixelOS,
+   or Android 18 Beta 1 GSI + GMS.
 3. After the download finishes, tap **导入 ROM** (Import ROM) and follow the on-screen prompts.
    ![Import ROM](../../public/guide/starmoe-box/import-rom.png)
 
@@ -84,6 +86,11 @@ child-process limit) in the top-right corner and follow the built-in guide.
 To upload new progress later, just repeat this step.
 
 ## Troubleshooting
+
+### Google Play is unavailable when signing in to the Japanese server
+
+The Japanese server signs in through Google Play, so the VM must use a ROM that includes GMS — for example
+PixelOS, or Android 18 Beta 1 GSI + GMS.
 
 ### StarMoe Box shows `UNABLE_TO_LAUNCH_BROWSER` when signing in
 

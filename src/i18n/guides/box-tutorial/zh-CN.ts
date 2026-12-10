@@ -48,7 +48,10 @@ export const zhCN: ChartDataGuide = {
           text: "返回 AndVM 主页，点击右下角 + 号 → ROM 市场。",
           image: { src: "/guide/starmoe-box/addrom.jpeg", alt: "选择 ROM" },
         },
-        "推荐下载 AndVM Lite Android 17（643MB）或 AndVM Lite Android 12（454MB）。",
+        {
+          text: "国际服：推荐下载 AndVM Lite Android 17（643MB）或 AndVM Lite Android 12（454MB）。",
+          lines: ["日服：需要通过 Google Play 登录，请选择带有 GMS 的 ROM，例如 PixelOS，或 Android 18 Beta 1 GSI + GMS。"],
+        },
         {
           text: "下载完成后点击导入 ROM，按页面提示完成导入。",
           image: { src: "/guide/starmoe-box/import-rom.png", alt: "导入 ROM", width: 400 },
@@ -99,6 +102,7 @@ export const zhCN: ChartDataGuide = {
       id: "faq",
       title: "常见问题排查",
       defs: [
+        ["日服登录时无法使用 Google Play", "日服账号需要通过 Google Play 登录，虚拟机必须使用带有 GMS 的 ROM（例如 PixelOS，或 Android 18 Beta 1 GSI + GMS）。"],
         ["StarMoe Box 登录时提示 UNABLE_TO_LAUNCH_BROWSER", "虚拟机内缺少可用的浏览器。请参考步骤 3 导入浏览器应用（如 Via）后重试。"],
         ["游戏或虚拟机闪退", "可能是设备运行内存不足，或没有解除子进程限制。低性能设备建议在使用虚拟机前清空宿主机全部应用后台。"],
         ["StarMoe Box 无法获取 Root 权限", "确认已经完成步骤 4，确保 StarMoe Box 已被加入到授权列表内。"],

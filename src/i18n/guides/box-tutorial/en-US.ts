@@ -48,7 +48,10 @@ export const enUS: ChartDataGuide = {
           text: "Return to the AndVM home screen and tap + in the bottom-right corner → 「ROM 市场」 (ROM market).",
           image: { src: "/guide/starmoe-box/addrom.jpeg", alt: "Choose a ROM" },
         },
-        "Download AndVM Lite Android 17 (643 MB) or AndVM Lite Android 12 (454 MB).",
+        {
+          text: "Global server: AndVM Lite Android 17 (643 MB) or AndVM Lite Android 12 (454 MB) is recommended.",
+          lines: ["Japanese server: it signs in through Google Play, so choose a ROM that includes GMS — for example PixelOS, or Android 18 Beta 1 GSI + GMS."],
+        },
         {
           text: "After the download finishes, tap 「导入 ROM」 (Import ROM) and follow the on-screen prompts.",
           image: { src: "/guide/starmoe-box/import-rom.png", alt: "Import ROM", width: 400 },
@@ -99,6 +102,7 @@ export const enUS: ChartDataGuide = {
       id: "faq",
       title: "Troubleshooting",
       defs: [
+        ["Google Play is unavailable when signing in to the Japanese server", "The Japanese server signs in through Google Play, so the VM must use a ROM that includes GMS — for example PixelOS, or Android 18 Beta 1 GSI + GMS."],
         ["StarMoe Box shows UNABLE_TO_LAUNCH_BROWSER when signing in", "The VM has no usable browser. Import a browser app (such as Via) as described in step 3 and try again."],
         ["The game or the VM crashes", "This can be caused by not enough RAM on the device, or the child-process limit still being on. On low-end devices, clear all background apps on the host before using the VM."],
         ["StarMoe Box cannot get root", "Make sure step 4 is complete and that StarMoe Box is in the authorized list."],
